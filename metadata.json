@@ -1,0 +1,6 @@
+{
+  "name": "Avtora",
+  "description": "O'zbekistonda mashinangizni oson soting, ishonchli toping — yangi va probegli avtomobillar bozori.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
